@@ -1,0 +1,14 @@
+.app{
+  background-color: aquamarine;
+  display: flex;
+}
+.user-card{
+  background-color: rgb(237, 237, 238);
+border-radius: 8px;
+flex-direction: row;
+padding: 10px;
+margin: 10px;
+}
+.user-list{
+  display: flex;
+}
